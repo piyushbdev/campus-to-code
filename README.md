@@ -36,8 +36,13 @@ Each folder contains my practice programs, exercises, mini projects, and learnin
 - Operators
 - Conditional Statements
 - Loops
-- Functions *(Coming Soon)*
-- Arrays *(Coming Soon)*
+- Functions
+- Arrays
+- Strings
+- Pointers
+- structures
+- Dynamic memory Allocation
+- File Handling
 
 
 
