@@ -1,18 +1,11 @@
 # campus-to-code
 
-This repository documents my journey of learning C programming and web development before and during college. Basically my coding sandbox. Documenting my journey from a complete beginner to a college dev, where I'm focusing heavily on C, web dev, and building cool stuff from scratch.
+This repository documents my journey of learning C programming before and during college. Basically my coding sandbox. Documenting my journey from a complete beginner to a college dev, where I'm focusing heavily on C, and building cool stuff from scratch.
 
 ## 📚 What I'm Learning
 
 ### 💻 Programming
 - C Language
-
-### 🌐 Web Development
-- HTML(Coming Soon)
-- CSS (Coming Soon)
-- Git & GitHub
-- JavaScript (Coming Soon)
-- Responsive Web Design (Coming Soon)
 
 ---
 
